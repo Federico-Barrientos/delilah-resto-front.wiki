@@ -1,0 +1,4 @@
+- React Router: https://reactrouter.com/en/main
+- Redux: https://es.redux.js.org/
+- Material UI: https://mui.com/
+- Axios: https://axios-http.com/es/docs/intro
